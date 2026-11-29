@@ -14,11 +14,21 @@
       <stop offset="0%" stop-color="#E8DFC9" stop-opacity="0.58"/>
       <stop offset="100%" stop-color="#E8DFC9" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="cardSweep0" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8DFC9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E8DFC9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E8DFC9" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="cardClip1">
       <rect x="1" y="1" width="284" height="214" rx="16"/>
     </clipPath>
     <linearGradient id="accentTop1" x1="22" y1="0" x2="184" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardSweep1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#93C5FD" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="cardClip2">
@@ -28,15 +38,13 @@
       <stop offset="0%" stop-color="#C8C6D0" stop-opacity="0.58"/>
       <stop offset="100%" stop-color="#C8C6D0" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="cardSweep2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8C6D0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C8C6D0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C8C6D0" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <style>
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.78; }
-      50% { opacity: 0.25; }
-    }
-    .twinkle-1 { animation: twinkle 6s ease-in-out infinite; }
-    .twinkle-2 { animation: twinkle 8s ease-in-out 2s infinite; }
-    .twinkle-3 { animation: twinkle 7s ease-in-out 3.5s infinite; }
     .sans { font-family: 'Pretendard Variable', 'Pretendard', 'Segoe UI Variable', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; }
     .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   </style>
@@ -44,33 +52,67 @@
   <g transform="translate(0, 0)">
     <g clip-path="url(#cardClip0)">
       <rect x="0" y="0" width="286" height="216" fill="url(#obsCardGrad)"/>
-      <g><circle cx="29.6" cy="73.8" r="0.80" fill="#F6F9FF" opacity="0.1"/>
-      <circle cx="190.7" cy="131.7" r="0.80" fill="#B0D4FF" opacity="0.14"/>
-      <circle cx="249.2" cy="191.0" r="0.55" fill="#F6F9FF" opacity="0.09"/>
-      <circle cx="59.4" cy="157.6" r="0.80" fill="#F4B4A4" opacity="0.1"/>
-      <circle cx="211.2" cy="151.0" r="0.80" fill="#C4DEFF" opacity="0.12"/>
-      <circle cx="190.9" cy="67.5" r="0.80" fill="#F6F9FF" opacity="0.37"/>
-      <circle cx="159.1" cy="83.8" r="0.55" fill="#F6F9FF" opacity="0.14"/>
-      <circle cx="265.1" cy="12.6" r="0.55" fill="#FFCE9E" opacity="0.4"/>
-      <circle cx="15.3" cy="140.4" r="0.55" fill="#F4B4A4" opacity="0.34"/>
-      <circle cx="62.3" cy="125.2" r="0.80" fill="#FFE4B0" opacity="0.11"/>
-      <circle class="twinkle-3" cx="149.4" cy="11.2" r="0.80" fill="#B0D4FF" opacity="0.57"/>
-      <circle class="twinkle-1" cx="32.4" cy="49.8" r="0.80" fill="#C4DEFF" opacity="0.36"/>
-      <circle cx="69.3" cy="106.7" r="0.80" fill="#FFCE9E" opacity="0.09"/>
-      <circle cx="226.2" cy="32.1" r="0.55" fill="#B0D4FF" opacity="0.36"/>
-      <circle cx="216.2" cy="191.5" r="1.05" fill="#F4B4A4" opacity="0.11"/>
-      <circle cx="92.0" cy="144.4" r="0.80" fill="#F6F9FF" opacity="0.16"/>
-      <circle cx="117.6" cy="99.5" r="1.35" fill="#FFCE9E" opacity="0.1"/>
-      <circle cx="180.4" cy="56.9" r="0.55" fill="#C4DEFF" opacity="0.5"/>
-      <circle cx="217.9" cy="110.6" r="1.05" fill="#FFE4B0" opacity="0.12"/></g>
-      <circle cx="256" cy="24" r="76" fill="#E8DFC9" opacity="0.065" filter="url(#cardBlur)"/>
+      <g>
+      <g>
+        <circle cx="22.7" cy="72.4" r="0.45" fill="#B0D4FF" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="4.6s" begin="2.0s" repeatCount="indefinite"/></circle>
+        <circle cx="176.6" cy="61.2" r="0.69" fill="#C4DEFF" opacity="0.22"></circle>
+        <circle cx="42.8" cy="121.6" r="0.69" fill="#C4DEFF" opacity="0.16"></circle>
+        <circle cx="255.6" cy="194.4" r="0.46" fill="#F6F9FF" opacity="0.19"></circle>
+        <circle cx="78.2" cy="42.9" r="0.83" fill="#F4B4A4" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="5.1s" begin="2.7s" repeatCount="indefinite"/></circle>
+        <circle cx="215.4" cy="152.8" r="0.7" fill="#C4DEFF" opacity="0.23"></circle>
+        <circle cx="85.6" cy="25.3" r="0.74" fill="#C4DEFF" opacity="0.18"></circle>
+        <circle cx="160.0" cy="82.9" r="0.46" fill="#FFCE9E" opacity="0.21"></circle>
+        <circle cx="120.4" cy="203.1" r="0.46" fill="#FFCE9E" opacity="0.13"><animate attributeName="opacity" values="0.13;0.12;0.13" dur="4.6s" begin="0.7s" repeatCount="indefinite"/></circle>
+        <circle cx="7.5" cy="141.7" r="0.76" fill="#F6F9FF" opacity="0.27"></circle>
+        <circle cx="99.2" cy="45.1" r="0.74" fill="#FFE4B0" opacity="0.21"></circle>
+        <circle cx="168.8" cy="122.4" r="0.71" fill="#F6F9FF" opacity="0.16"></circle>
+        <circle cx="145.6" cy="191.6" r="0.54" fill="#F6F9FF" opacity="0.32"><animate attributeName="opacity" values="0.32;0.12;0.32" dur="2.7s" begin="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="140.0" cy="6.5" r="0.56" fill="#FFCE9E" opacity="0.22"></circle>
+        <circle cx="166.8" cy="111.1" r="0.62" fill="#FFCE9E" opacity="0.24"></circle>
+        <circle cx="51.6" cy="17.7" r="0.68" fill="#F6F9FF" opacity="0.16"></circle>
+        <circle cx="97.3" cy="186.7" r="0.67" fill="#F6F9FF" opacity="0.29"><animate attributeName="opacity" values="0.29;0.12;0.29" dur="5.2s" begin="1.9s" repeatCount="indefinite"/></circle>
+        <circle cx="226.1" cy="188.4" r="0.55" fill="#C4DEFF" opacity="0.23"></circle>
+      </g>
+      <g transform="translate(286, 0)">
+        <circle cx="22.7" cy="72.4" r="0.45" fill="#B0D4FF" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="4.6s" begin="2.0s" repeatCount="indefinite"/></circle>
+        <circle cx="176.6" cy="61.2" r="0.69" fill="#C4DEFF" opacity="0.22"></circle>
+        <circle cx="42.8" cy="121.6" r="0.69" fill="#C4DEFF" opacity="0.16"></circle>
+        <circle cx="255.6" cy="194.4" r="0.46" fill="#F6F9FF" opacity="0.19"></circle>
+        <circle cx="78.2" cy="42.9" r="0.83" fill="#F4B4A4" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="5.1s" begin="2.7s" repeatCount="indefinite"/></circle>
+        <circle cx="215.4" cy="152.8" r="0.7" fill="#C4DEFF" opacity="0.23"></circle>
+        <circle cx="85.6" cy="25.3" r="0.74" fill="#C4DEFF" opacity="0.18"></circle>
+        <circle cx="160.0" cy="82.9" r="0.46" fill="#FFCE9E" opacity="0.21"></circle>
+        <circle cx="120.4" cy="203.1" r="0.46" fill="#FFCE9E" opacity="0.13"><animate attributeName="opacity" values="0.13;0.12;0.13" dur="4.6s" begin="0.7s" repeatCount="indefinite"/></circle>
+        <circle cx="7.5" cy="141.7" r="0.76" fill="#F6F9FF" opacity="0.27"></circle>
+        <circle cx="99.2" cy="45.1" r="0.74" fill="#FFE4B0" opacity="0.21"></circle>
+        <circle cx="168.8" cy="122.4" r="0.71" fill="#F6F9FF" opacity="0.16"></circle>
+        <circle cx="145.6" cy="191.6" r="0.54" fill="#F6F9FF" opacity="0.32"><animate attributeName="opacity" values="0.32;0.12;0.32" dur="2.7s" begin="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="140.0" cy="6.5" r="0.56" fill="#FFCE9E" opacity="0.22"></circle>
+        <circle cx="166.8" cy="111.1" r="0.62" fill="#FFCE9E" opacity="0.24"></circle>
+        <circle cx="51.6" cy="17.7" r="0.68" fill="#F6F9FF" opacity="0.16"></circle>
+        <circle cx="97.3" cy="186.7" r="0.67" fill="#F6F9FF" opacity="0.29"><animate attributeName="opacity" values="0.29;0.12;0.29" dur="5.2s" begin="1.9s" repeatCount="indefinite"/></circle>
+        <circle cx="226.1" cy="188.4" r="0.55" fill="#C4DEFF" opacity="0.23"></circle>
+      </g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-286 0" dur="38.0s" repeatCount="indefinite"/>
+    </g>
+      <circle cx="256" cy="24" r="76" fill="#E8DFC9" opacity="0.065" filter="url(#cardBlur)">
+        <animate attributeName="opacity" values="0.045;0.11;0.045" dur="6s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+
       <rect x="22" y="1" width="162" height="1.3" fill="url(#accentTop0)"/>
+      <rect x="-70" y="0.9" width="76" height="1.8" fill="url(#cardSweep0)">
+        <animate attributeName="x" values="-80;300" dur="5.4s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.2;0.8;1" dur="5.4s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
 
       <g transform="translate(24, 24)">
         <rect x="0" y="0" width="38" height="38" rx="10" fill="rgba(232,223,201,0.09)" stroke="rgba(232,223,201,0.28)" stroke-width="1"/>
         
               <circle cx="19" cy="19" r="8.2" stroke="#E8DFC9" stroke-width="1.5"/>
-              <polygon points="22.8,15.2 20.5,20.5 15.2,22.8 17.5,17.5" fill="#E8DFC9" opacity="0.92"/>
+              <g>
+                <polygon points="22.8,15.2 20.5,20.5 15.2,22.8 17.5,17.5" fill="#E8DFC9" opacity="0.95"/>
+                <animateTransform attributeName="transform" type="rotate" values="-18 19 19; 28 19 19; -18 19 19" dur="5.2s" repeatCount="indefinite"/>
+              </g>
             
       </g>
 
@@ -90,34 +132,73 @@
   <g transform="translate(307, 0)">
     <g clip-path="url(#cardClip1)">
       <rect x="0" y="0" width="286" height="216" fill="url(#obsCardGrad)"/>
-      <g><circle cx="116.3" cy="21.0" r="1.05" fill="#FFCE9E" opacity="0.2"/>
-      <circle cx="64.8" cy="106.9" r="0.80" fill="#C4DEFF" opacity="0.11"/>
-      <circle cx="117.4" cy="103.3" r="0.80" fill="#FFCE9E" opacity="0.1"/>
-      <circle cx="21.6" cy="58.7" r="0.80" fill="#B0D4FF" opacity="0.55"/>
-      <circle cx="265.6" cy="192.3" r="1.05" fill="#FFE4B0" opacity="0.12"/>
-      <circle cx="80.3" cy="44.7" r="0.55" fill="#FFE4B0" opacity="0.26"/>
-      <circle class="twinkle-2" cx="219.2" cy="48.8" r="0.55" fill="#FFE4B0" opacity="0.43"/>
-      <circle cx="88.5" cy="179.6" r="1.35" fill="#FFE4B0" opacity="0.12"/>
-      <circle cx="219.7" cy="86.7" r="0.55" fill="#C4DEFF" opacity="0.09"/>
-      <circle cx="242.2" cy="183.8" r="1.35" fill="#F6F9FF" opacity="0.13"/>
-      <circle cx="262.8" cy="200.1" r="0.80" fill="#FFCE9E" opacity="0.28"/>
-      <circle cx="205.2" cy="59.4" r="0.80" fill="#C4DEFF" opacity="0.52"/>
-      <circle cx="183.3" cy="194.4" r="0.80" fill="#FFE4B0" opacity="0.11"/>
-      <circle cx="127.2" cy="182.0" r="0.55" fill="#FFE4B0" opacity="0.11"/>
-      <circle cx="170.3" cy="15.2" r="0.55" fill="#F6F9FF" opacity="0.57"/>
-      <circle cx="63.0" cy="143.5" r="0.55" fill="#F6F9FF" opacity="0.11"/>
-      <circle cx="153.5" cy="158.2" r="0.55" fill="#FFCE9E" opacity="0.1"/>
-      <circle cx="265.1" cy="194.4" r="0.55" fill="#FFE4B0" opacity="0.1"/>
-      <circle cx="73.4" cy="118.6" r="0.55" fill="#F6F9FF" opacity="0.16"/>
-      <circle cx="94.0" cy="133.0" r="0.80" fill="#F4B4A4" opacity="0.08"/></g>
-      <circle cx="256" cy="24" r="76" fill="#93C5FD" opacity="0.065" filter="url(#cardBlur)"/>
+      <g>
+      <g>
+        <circle cx="216.4" cy="137.5" r="0.65" fill="#FFE4B0" opacity="0.16"><animate attributeName="opacity" values="0.16;0.12;0.16" dur="3.7s" begin="0.2s" repeatCount="indefinite"/></circle>
+        <circle cx="127.1" cy="98.1" r="0.9" fill="#B0D4FF" opacity="0.17"></circle>
+        <circle cx="141.4" cy="130.7" r="0.88" fill="#C4DEFF" opacity="0.15"></circle>
+        <circle cx="115.8" cy="103.1" r="0.66" fill="#F4B4A4" opacity="0.19"></circle>
+        <circle cx="200.8" cy="13.5" r="0.57" fill="#B0D4FF" opacity="0.22"><animate attributeName="opacity" values="0.22;0.12;0.22" dur="5.0s" begin="1.5s" repeatCount="indefinite"/></circle>
+        <circle cx="273.1" cy="195.7" r="0.54" fill="#F4B4A4" opacity="0.19"></circle>
+        <circle cx="14.8" cy="59.2" r="0.54" fill="#FFE4B0" opacity="0.15"></circle>
+        <circle cx="39.4" cy="51.0" r="0.85" fill="#FFE4B0" opacity="0.2"></circle>
+        <circle cx="70.1" cy="188.6" r="0.63" fill="#B0D4FF" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="5.0s" begin="3.0s" repeatCount="indefinite"/></circle>
+        <circle cx="71.4" cy="77.3" r="0.48" fill="#FFE4B0" opacity="0.26"></circle>
+        <circle cx="112.8" cy="161.5" r="0.62" fill="#FFCE9E" opacity="0.13"></circle>
+        <circle cx="158.5" cy="77.2" r="0.62" fill="#FFE4B0" opacity="0.23"></circle>
+        <circle cx="8.2" cy="201.2" r="0.93" fill="#FFCE9E" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="3.5s" begin="0.9s" repeatCount="indefinite"/></circle>
+        <circle cx="209.0" cy="57.4" r="0.75" fill="#FFCE9E" opacity="0.25"></circle>
+        <circle cx="88.0" cy="139.4" r="0.92" fill="#FFE4B0" opacity="0.22"></circle>
+        <circle cx="188.6" cy="101.2" r="0.67" fill="#F6F9FF" opacity="0.18"></circle>
+        <circle cx="205.8" cy="96.6" r="0.82" fill="#FFE4B0" opacity="0.13"><animate attributeName="opacity" values="0.13;0.12;0.13" dur="2.9s" begin="1.7s" repeatCount="indefinite"/></circle>
+        <circle cx="47.6" cy="8.6" r="0.48" fill="#F4B4A4" opacity="0.21"></circle>
+      </g>
+      <g transform="translate(286, 0)">
+        <circle cx="216.4" cy="137.5" r="0.65" fill="#FFE4B0" opacity="0.16"><animate attributeName="opacity" values="0.16;0.12;0.16" dur="3.7s" begin="0.2s" repeatCount="indefinite"/></circle>
+        <circle cx="127.1" cy="98.1" r="0.9" fill="#B0D4FF" opacity="0.17"></circle>
+        <circle cx="141.4" cy="130.7" r="0.88" fill="#C4DEFF" opacity="0.15"></circle>
+        <circle cx="115.8" cy="103.1" r="0.66" fill="#F4B4A4" opacity="0.19"></circle>
+        <circle cx="200.8" cy="13.5" r="0.57" fill="#B0D4FF" opacity="0.22"><animate attributeName="opacity" values="0.22;0.12;0.22" dur="5.0s" begin="1.5s" repeatCount="indefinite"/></circle>
+        <circle cx="273.1" cy="195.7" r="0.54" fill="#F4B4A4" opacity="0.19"></circle>
+        <circle cx="14.8" cy="59.2" r="0.54" fill="#FFE4B0" opacity="0.15"></circle>
+        <circle cx="39.4" cy="51.0" r="0.85" fill="#FFE4B0" opacity="0.2"></circle>
+        <circle cx="70.1" cy="188.6" r="0.63" fill="#B0D4FF" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="5.0s" begin="3.0s" repeatCount="indefinite"/></circle>
+        <circle cx="71.4" cy="77.3" r="0.48" fill="#FFE4B0" opacity="0.26"></circle>
+        <circle cx="112.8" cy="161.5" r="0.62" fill="#FFCE9E" opacity="0.13"></circle>
+        <circle cx="158.5" cy="77.2" r="0.62" fill="#FFE4B0" opacity="0.23"></circle>
+        <circle cx="8.2" cy="201.2" r="0.93" fill="#FFCE9E" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="3.5s" begin="0.9s" repeatCount="indefinite"/></circle>
+        <circle cx="209.0" cy="57.4" r="0.75" fill="#FFCE9E" opacity="0.25"></circle>
+        <circle cx="88.0" cy="139.4" r="0.92" fill="#FFE4B0" opacity="0.22"></circle>
+        <circle cx="188.6" cy="101.2" r="0.67" fill="#F6F9FF" opacity="0.18"></circle>
+        <circle cx="205.8" cy="96.6" r="0.82" fill="#FFE4B0" opacity="0.13"><animate attributeName="opacity" values="0.13;0.12;0.13" dur="2.9s" begin="1.7s" repeatCount="indefinite"/></circle>
+        <circle cx="47.6" cy="8.6" r="0.48" fill="#F4B4A4" opacity="0.21"></circle>
+      </g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-286 0" dur="45.0s" repeatCount="indefinite"/>
+    </g>
+      <circle cx="256" cy="24" r="76" fill="#93C5FD" opacity="0.065" filter="url(#cardBlur)">
+        <animate attributeName="opacity" values="0.045;0.11;0.045" dur="6s" begin="1.6s" repeatCount="indefinite"/>
+      </circle>
+
       <rect x="22" y="1" width="162" height="1.3" fill="url(#accentTop1)"/>
+      <rect x="-70" y="0.9" width="76" height="1.8" fill="url(#cardSweep1)">
+        <animate attributeName="x" values="-80;300" dur="5.4s" begin="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.2;0.8;1" dur="5.4s" begin="1.6s" repeatCount="indefinite"/>
+      </rect>
 
       <g transform="translate(24, 24)">
         <rect x="0" y="0" width="38" height="38" rx="10" fill="rgba(147,197,253,0.09)" stroke="rgba(147,197,253,0.26)" stroke-width="1"/>
         
-              <path d="M19 9.8L21.1 15.9L27.2 18L21.1 20.1L19 26.2L16.9 20.1L10.8 18L16.9 15.9L19 9.8Z" stroke="#93C5FD" stroke-width="1.55" stroke-linejoin="round"/>
-              <circle cx="26.2" cy="11.6" r="1.35" fill="#E8DFC9"/>
+              <g transform="translate(19, 19)">
+                <g>
+                  <path d="M0 -8.2 L2.1 -2.1 L8.2 0 L2.1 2.1 L0 8.2 L-2.1 2.1 L-8.2 0 L-2.1 -2.1 Z" stroke="#93C5FD" stroke-width="1.55" stroke-linejoin="round"/>
+                  <animateTransform attributeName="transform" type="rotate" values="0; 45; 0" dur="6.4s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.72; 1; 0.72" dur="3.2s" repeatCount="indefinite"/>
+                </g>
+              </g>
+              <circle cx="26.5" cy="11.5" r="1.5" fill="#E8DFC9">
+                <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/>
+                <animate attributeName="r" values="1.1;1.9;1.1" dur="2.4s" repeatCount="indefinite"/>
+              </circle>
             
       </g>
 
@@ -137,34 +218,69 @@
   <g transform="translate(614, 0)">
     <g clip-path="url(#cardClip2)">
       <rect x="0" y="0" width="286" height="216" fill="url(#obsCardGrad)"/>
-      <g><circle cx="272.1" cy="201.4" r="0.80" fill="#B0D4FF" opacity="0.5"/>
-      <circle cx="102.2" cy="28.8" r="0.55" fill="#FFE4B0" opacity="0.4"/>
-      <circle class="twinkle-1" cx="103.8" cy="61.2" r="0.80" fill="#FFCE9E" opacity="0.33"/>
-      <circle cx="146.5" cy="82.8" r="0.80" fill="#F4B4A4" opacity="0.1"/>
-      <circle cx="125.6" cy="76.0" r="0.55" fill="#B0D4FF" opacity="0.14"/>
-      <circle cx="240.4" cy="135.1" r="0.55" fill="#FFE4B0" opacity="0.13"/>
-      <circle class="twinkle-1" cx="68.4" cy="61.7" r="0.80" fill="#B0D4FF" opacity="0.5"/>
-      <circle cx="250.0" cy="185.5" r="0.80" fill="#F4B4A4" opacity="0.08"/>
-      <circle cx="223.6" cy="195.5" r="1.35" fill="#B0D4FF" opacity="0.15"/>
-      <circle cx="199.7" cy="145.7" r="0.55" fill="#C4DEFF" opacity="0.11"/>
-      <circle cx="86.5" cy="40.4" r="0.55" fill="#B0D4FF" opacity="0.54"/>
-      <circle class="twinkle-3" cx="13.2" cy="170.3" r="1.05" fill="#FFE4B0" opacity="0.37"/>
-      <circle cx="68.9" cy="115.3" r="0.55" fill="#F4B4A4" opacity="0.1"/>
-      <circle class="twinkle-2" cx="110.9" cy="24.1" r="1.35" fill="#B0D4FF" opacity="0.42"/>
-      <circle cx="69.8" cy="118.4" r="0.55" fill="#F4B4A4" opacity="0.1"/>
-      <circle cx="82.8" cy="147.5" r="0.55" fill="#F6F9FF" opacity="0.12"/>
-      <circle cx="31.9" cy="192.3" r="1.05" fill="#FFCE9E" opacity="0.12"/>
-      <circle class="twinkle-3" cx="267.9" cy="25.3" r="0.55" fill="#B0D4FF" opacity="0.31"/>
-      <circle cx="49.7" cy="104.0" r="1.05" fill="#F4B4A4" opacity="0.08"/></g>
-      <circle cx="256" cy="24" r="76" fill="#C8C6D0" opacity="0.065" filter="url(#cardBlur)"/>
+      <g>
+      <g>
+        <circle cx="29.2" cy="177.8" r="0.75" fill="#FFE4B0" opacity="0.13"><animate attributeName="opacity" values="0.13;0.12;0.13" dur="5.4s" begin="2.9s" repeatCount="indefinite"/></circle>
+        <circle cx="76.7" cy="54.3" r="0.46" fill="#FFE4B0" opacity="0.18"></circle>
+        <circle cx="30.7" cy="189.2" r="0.51" fill="#C4DEFF" opacity="0.24"></circle>
+        <circle cx="253.4" cy="122.7" r="0.74" fill="#FFCE9E" opacity="0.14"></circle>
+        <circle cx="212.5" cy="66.8" r="0.49" fill="#C4DEFF" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="4.3s" begin="0.4s" repeatCount="indefinite"/></circle>
+        <circle cx="257.4" cy="201.4" r="0.85" fill="#FFE4B0" opacity="0.21"></circle>
+        <circle cx="245.7" cy="19.7" r="0.77" fill="#FFCE9E" opacity="0.15"></circle>
+        <circle cx="124.6" cy="74.7" r="0.61" fill="#FFE4B0" opacity="0.16"></circle>
+        <circle cx="246.4" cy="136.2" r="0.51" fill="#F4B4A4" opacity="0.2"><animate attributeName="opacity" values="0.2;0.12;0.2" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></circle>
+        <circle cx="77.3" cy="63.4" r="0.84" fill="#C4DEFF" opacity="0.13"></circle>
+        <circle cx="256.5" cy="188.6" r="0.78" fill="#F4B4A4" opacity="0.1"></circle>
+        <circle cx="147.4" cy="204.7" r="0.47" fill="#B0D4FF" opacity="0.31"></circle>
+        <circle cx="259.6" cy="207.2" r="0.81" fill="#F4B4A4" opacity="0.12"><animate attributeName="opacity" values="0.12;0.12;0.12" dur="2.8s" begin="2.1s" repeatCount="indefinite"/></circle>
+        <circle cx="255.9" cy="64.0" r="0.53" fill="#B0D4FF" opacity="0.14"></circle>
+        <circle cx="239.6" cy="104.9" r="0.45" fill="#FFE4B0" opacity="0.27"></circle>
+        <circle cx="133.0" cy="40.2" r="0.56" fill="#C4DEFF" opacity="0.14"></circle>
+        <circle cx="12.6" cy="171.4" r="0.51" fill="#FFCE9E" opacity="0.25"><animate attributeName="opacity" values="0.25;0.12;0.25" dur="5.4s" begin="2.8s" repeatCount="indefinite"/></circle>
+        <circle cx="148.5" cy="21.9" r="0.56" fill="#C4DEFF" opacity="0.15"></circle>
+      </g>
+      <g transform="translate(286, 0)">
+        <circle cx="29.2" cy="177.8" r="0.75" fill="#FFE4B0" opacity="0.13"><animate attributeName="opacity" values="0.13;0.12;0.13" dur="5.4s" begin="2.9s" repeatCount="indefinite"/></circle>
+        <circle cx="76.7" cy="54.3" r="0.46" fill="#FFE4B0" opacity="0.18"></circle>
+        <circle cx="30.7" cy="189.2" r="0.51" fill="#C4DEFF" opacity="0.24"></circle>
+        <circle cx="253.4" cy="122.7" r="0.74" fill="#FFCE9E" opacity="0.14"></circle>
+        <circle cx="212.5" cy="66.8" r="0.49" fill="#C4DEFF" opacity="0.19"><animate attributeName="opacity" values="0.19;0.12;0.19" dur="4.3s" begin="0.4s" repeatCount="indefinite"/></circle>
+        <circle cx="257.4" cy="201.4" r="0.85" fill="#FFE4B0" opacity="0.21"></circle>
+        <circle cx="245.7" cy="19.7" r="0.77" fill="#FFCE9E" opacity="0.15"></circle>
+        <circle cx="124.6" cy="74.7" r="0.61" fill="#FFE4B0" opacity="0.16"></circle>
+        <circle cx="246.4" cy="136.2" r="0.51" fill="#F4B4A4" opacity="0.2"><animate attributeName="opacity" values="0.2;0.12;0.2" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></circle>
+        <circle cx="77.3" cy="63.4" r="0.84" fill="#C4DEFF" opacity="0.13"></circle>
+        <circle cx="256.5" cy="188.6" r="0.78" fill="#F4B4A4" opacity="0.1"></circle>
+        <circle cx="147.4" cy="204.7" r="0.47" fill="#B0D4FF" opacity="0.31"></circle>
+        <circle cx="259.6" cy="207.2" r="0.81" fill="#F4B4A4" opacity="0.12"><animate attributeName="opacity" values="0.12;0.12;0.12" dur="2.8s" begin="2.1s" repeatCount="indefinite"/></circle>
+        <circle cx="255.9" cy="64.0" r="0.53" fill="#B0D4FF" opacity="0.14"></circle>
+        <circle cx="239.6" cy="104.9" r="0.45" fill="#FFE4B0" opacity="0.27"></circle>
+        <circle cx="133.0" cy="40.2" r="0.56" fill="#C4DEFF" opacity="0.14"></circle>
+        <circle cx="12.6" cy="171.4" r="0.51" fill="#FFCE9E" opacity="0.25"><animate attributeName="opacity" values="0.25;0.12;0.25" dur="5.4s" begin="2.8s" repeatCount="indefinite"/></circle>
+        <circle cx="148.5" cy="21.9" r="0.56" fill="#C4DEFF" opacity="0.15"></circle>
+      </g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-286 0" dur="52.0s" repeatCount="indefinite"/>
+    </g>
+      <circle cx="256" cy="24" r="76" fill="#C8C6D0" opacity="0.065" filter="url(#cardBlur)">
+        <animate attributeName="opacity" values="0.045;0.11;0.045" dur="6s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+
       <rect x="22" y="1" width="162" height="1.3" fill="url(#accentTop2)"/>
+      <rect x="-70" y="0.9" width="76" height="1.8" fill="url(#cardSweep2)">
+        <animate attributeName="x" values="-80;300" dur="5.4s" begin="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.2;0.8;1" dur="5.4s" begin="3.2s" repeatCount="indefinite"/>
+      </rect>
 
       <g transform="translate(24, 24)">
         <rect x="0" y="0" width="38" height="38" rx="10" fill="rgba(200,198,208,0.09)" stroke="rgba(200,198,208,0.26)" stroke-width="1"/>
         
-              <ellipse cx="19" cy="19" rx="9.5" ry="4.2" transform="rotate(-24 19 19)" stroke="#C8C6D0" stroke-width="1.4"/>
+              <g transform="rotate(-24 19 19)">
+                <ellipse cx="19" cy="19" rx="10" ry="4.4" stroke="#C8C6D0" stroke-width="1.35" stroke-opacity="0.7"/>
+                <circle r="1.8" fill="#E8DFC9">
+                  <animateMotion dur="4.2s" repeatCount="indefinite" path="M 9 19 A 10 4.4 0 1 1 29 19 A 10 4.4 0 1 1 9 19 Z"/>
+                </circle>
+              </g>
               <circle cx="19" cy="19" r="3.4" stroke="#E8DFC9" stroke-width="1.4"/>
-              <circle cx="26.8" cy="15.2" r="1.4" fill="#C8C6D0"/>
             
       </g>
 
