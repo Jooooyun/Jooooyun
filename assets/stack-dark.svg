@@ -1,0 +1,128 @@
+<svg width="900" height="252" viewBox="0 0 900 252" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="stackClip">
+      <rect x="1" y="1" width="898" height="250" rx="20"/>
+    </clipPath>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="900" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111723"/>
+      <stop offset="100%" stop-color="#151D2C"/>
+    </linearGradient>
+    <linearGradient id="headerLine" x1="34" y1="0" x2="866" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.5"/>
+      <stop offset="35%" stop-color="#232F45"/>
+      <stop offset="100%" stop-color="#232F45" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="stackBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#stackClip)">
+    <rect x="0" y="0" width="900" height="252" fill="url(#stackBg)"/>
+    <ellipse cx="810" cy="30" rx="170" ry="85" fill="#38BDF8" opacity="0.09" filter="url(#stackBlur)"/>
+    <ellipse cx="90" cy="235" rx="160" ry="75" fill="#818CF8" opacity="0.08" filter="url(#stackBlur)"/>
+
+    <circle cx="38" cy="34" r="3.5" fill="#818CF8"/>
+    <text x="51" y="38" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#F0F6FC">TECH STACK &amp; TOOLKIT</text>
+    <text x="866" y="38" text-anchor="end" class="sans" font-size="12" font-weight="500" fill="#72829A">필요에 따라 폭넓게 다루는 기술</text>
+    <rect x="34" y="54" width="832" height="1.2" fill="url(#headerLine)"/>
+
+    
+    <text x="34" y="93" class="mono" font-size="11" font-weight="600" letter-spacing="1.15" fill="#A5B4C8">LANGUAGES</text>
+    <text x="34" y="110" class="sans" font-size="11" fill="#72829A">언어</text>
+    <g transform="translate(214, 80)">
+      <rect x="0" y="0" width="112" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#F59E0B" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#F59E0B"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">JavaScript</text>
+    </g>
+    <g transform="translate(337, 80)">
+      <rect x="0" y="0" width="92" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#3B82F6" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#3B82F6"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Python</text>
+    </g>
+    <g transform="translate(440, 80)">
+      <rect x="0" y="0" width="68" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#A855F7" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#A855F7"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">C#</text>
+    </g>
+    <g transform="translate(519, 80)">
+      <rect x="0" y="0" width="122" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#F97316" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#F97316"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">HTML &amp; CSS</text>
+    </g>
+    <g transform="translate(652, 80)">
+      <rect x="0" y="0" width="116" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#38BDF8" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#38BDF8"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">PowerShell</text>
+    </g><line x1="34" y1="122" x2="866" y2="122" stroke="#232F45" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="34" y="149" class="mono" font-size="11" font-weight="600" letter-spacing="1.15" fill="#A5B4C8">WEB &amp; RUNTIME</text>
+    <text x="34" y="166" class="sans" font-size="11" fill="#72829A">웹 · 런타임</text>
+    <g transform="translate(214, 136)">
+      <rect x="0" y="0" width="96" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#22C55E" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#22C55E"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Node.js</text>
+    </g>
+    <g transform="translate(321, 136)">
+      <rect x="0" y="0" width="88" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#0EA5E9" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#0EA5E9"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">SQLite</text>
+    </g>
+    <g transform="translate(420, 136)">
+      <rect x="0" y="0" width="126" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#6366F1" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#6366F1"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Chrome MV3</text>
+    </g>
+    <g transform="translate(557, 136)">
+      <rect x="0" y="0" width="132" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#14B8A6" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#14B8A6"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">WebRTC · SSE</text>
+    </g>
+    <g transform="translate(700, 136)">
+      <rect x="0" y="0" width="104" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#818CF8" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#818CF8"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">REST API</text>
+    </g><line x1="34" y1="178" x2="866" y2="178" stroke="#232F45" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="34" y="205" class="mono" font-size="11" font-weight="600" letter-spacing="1.15" fill="#A5B4C8">CREATIVE &amp; TOOLS</text>
+    <text x="34" y="222" class="sans" font-size="11" fill="#72829A">엔진 · 도구</text>
+    <g transform="translate(214, 192)">
+      <rect x="0" y="0" width="84" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#E2E8F0" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#E2E8F0"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Unity</text>
+    </g>
+    <g transform="translate(309, 192)">
+      <rect x="0" y="0" width="126" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#F43F5E" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#F43F5E"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Git &amp; GitHub</text>
+    </g>
+    <g transform="translate(446, 192)">
+      <rect x="0" y="0" width="128" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#C084FC" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#C084FC"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">AI Workflows</text>
+    </g>
+    <g transform="translate(585, 192)">
+      <rect x="0" y="0" width="140" height="34" rx="10" fill="#182132" stroke="#2A3750" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4.5" fill="#38BDF8" opacity="0.22"/>
+      <circle cx="16" cy="17" r="3" fill="#38BDF8"/>
+      <text x="29" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">CLI Automation</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="250" rx="20" stroke="#29364E" stroke-width="1.15"/>
+</svg>

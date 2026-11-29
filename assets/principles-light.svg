@@ -1,0 +1,119 @@
+<svg width="900" height="216" viewBox="0 0 900 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="286" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F7F9FD"/>
+    </linearGradient>
+    <filter id="cardBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <clipPath id="cardClip0">
+      <rect x="1" y="1" width="284" height="214" rx="18"/>
+    </clipPath>
+    <linearGradient id="accentBar0" x1="24" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip1">
+      <rect x="1" y="1" width="284" height="214" rx="18"/>
+    </clipPath>
+    <linearGradient id="accentBar1" x1="24" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip2">
+      <rect x="1" y="1" width="284" height="214" rx="18"/>
+    </clipPath>
+    <linearGradient id="accentBar2" x1="24" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  
+  <g transform="translate(0, 0)">
+    <g clip-path="url(#cardClip0)">
+      <rect x="0" y="0" width="286" height="216" fill="url(#cardBg)"/>
+      <circle cx="255" cy="24" r="78" fill="#4F46E5" opacity="0.09" filter="url(#cardBlur)"/>
+      <rect x="24" y="1" width="156" height="1.5" fill="url(#accentBar0)"/>
+
+      <g transform="translate(24, 24)">
+        <rect x="0" y="0" width="38" height="38" rx="11" fill="rgba(79, 70, 229, 0.09)" stroke="rgba(79, 70, 229, 0.24)" stroke-width="1"/>
+        
+              <circle cx="19" cy="19" r="8.5" stroke="#4F46E5" stroke-width="1.6"/>
+              <polygon points="22.8,15.2 20.6,20.6 15.2,22.8 17.4,17.4" fill="#4F46E5" opacity="0.88"/>
+            
+      </g>
+
+      <text x="74" y="47" class="mono" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#4F46E5">01 · MINDSET</text>
+
+      <text x="24" y="96" class="sans" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#0F172A">Curiosity First</text>
+      <text x="24" y="121" class="sans" font-size="13" font-weight="500" fill="#475569">호기심이 이끄는 다양한 시도</text>
+
+      <line x1="24" y1="139" x2="262" y2="139" stroke="#E2E8F2" stroke-width="1"/>
+
+      <text x="24" y="164" class="sans" font-size="12.2" fill="#64748B">Not tied to a single box or field.</text>
+      <text x="24" y="184" class="sans" font-size="12.2" fill="#64748B">When an idea sparks, I dive in and build.</text>
+    </g>
+
+    <rect x="1" y="1" width="284" height="214" rx="18" stroke="#D8E1EE" stroke-width="1.1"/>
+  </g>
+  <g transform="translate(307, 0)">
+    <g clip-path="url(#cardClip1)">
+      <rect x="0" y="0" width="286" height="216" fill="url(#cardBg)"/>
+      <circle cx="255" cy="24" r="78" fill="#0284C7" opacity="0.09" filter="url(#cardBlur)"/>
+      <rect x="24" y="1" width="156" height="1.5" fill="url(#accentBar1)"/>
+
+      <g transform="translate(24, 24)">
+        <rect x="0" y="0" width="38" height="38" rx="11" fill="rgba(2, 132, 199, 0.09)" stroke="rgba(2, 132, 199, 0.24)" stroke-width="1"/>
+        
+              <path d="M19 9.5L21.2 15.8L27.5 18L21.2 20.2L19 26.5L16.8 20.2L10.5 18L16.8 15.8L19 9.5Z" stroke="#0284C7" stroke-width="1.65" stroke-linejoin="round"/>
+              <circle cx="26.5" cy="11.5" r="1.4" fill="#0284C7"/>
+            
+      </g>
+
+      <text x="74" y="47" class="mono" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#0284C7">02 · APPROACH</text>
+
+      <text x="24" y="96" class="sans" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#0F172A">Idea to Reality</text>
+      <text x="24" y="121" class="sans" font-size="13" font-weight="500" fill="#475569">상상을 직접 구현하는 과정</text>
+
+      <line x1="24" y1="139" x2="262" y2="139" stroke="#E2E8F2" stroke-width="1"/>
+
+      <text x="24" y="164" class="sans" font-size="12.2" fill="#64748B">Blending code, design, and AI</text>
+      <text x="24" y="184" class="sans" font-size="12.2" fill="#64748B">to turn rough concepts into real work.</text>
+    </g>
+
+    <rect x="1" y="1" width="284" height="214" rx="18" stroke="#D8E1EE" stroke-width="1.1"/>
+  </g>
+  <g transform="translate(614, 0)">
+    <g clip-path="url(#cardClip2)">
+      <rect x="0" y="0" width="286" height="216" fill="url(#cardBg)"/>
+      <circle cx="255" cy="24" r="78" fill="#7C3AED" opacity="0.09" filter="url(#cardBlur)"/>
+      <rect x="24" y="1" width="156" height="1.5" fill="url(#accentBar2)"/>
+
+      <g transform="translate(24, 24)">
+        <rect x="0" y="0" width="38" height="38" rx="11" fill="rgba(124, 58, 237, 0.09)" stroke="rgba(124, 58, 237, 0.24)" stroke-width="1"/>
+        
+              <path d="M19 10.5L28 15L19 19.5L10 15L19 10.5Z" stroke="#7C3AED" stroke-width="1.65" stroke-linejoin="round"/>
+              <path d="M10 19.5L19 24L28 19.5" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10 23.8L19 28.3L28 23.8" stroke="#7C3AED" stroke-width="1.4" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+            
+      </g>
+
+      <text x="74" y="47" class="mono" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#7C3AED">03 · RANGE</text>
+
+      <text x="24" y="96" class="sans" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#0F172A">Wide Canvas</text>
+      <text x="24" y="121" class="sans" font-size="13" font-weight="500" fill="#475569">분야를 넘나드는 폭넓은 작업</text>
+
+      <line x1="24" y1="139" x2="262" y2="139" stroke="#E2E8F2" stroke-width="1"/>
+
+      <text x="24" y="164" class="sans" font-size="12.2" fill="#64748B">From everyday tools and web apps</text>
+      <text x="24" y="184" class="sans" font-size="12.2" fill="#64748B">to interactive worlds and beyond.</text>
+    </g>
+
+    <rect x="1" y="1" width="284" height="214" rx="18" stroke="#D8E1EE" stroke-width="1.1"/>
+  </g>
+</svg>

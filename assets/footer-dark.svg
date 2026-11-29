@@ -1,0 +1,51 @@
+<svg width="900" height="114" viewBox="0 0 900 114" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="898" height="112" rx="18"/>
+    </clipPath>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="900" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E131D"/>
+      <stop offset="100%" stop-color="#131A28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="900" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes waveShiftA {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-45px); }
+    }
+    @keyframes waveShiftB {
+      0%, 100% { transform: translateX(-35px); }
+      50% { transform: translateX(15px); }
+    }
+    .wave-a { animation: waveShiftA 10s ease-in-out infinite; }
+    .wave-b { animation: waveShiftB 13s ease-in-out infinite; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="900" height="114" fill="url(#footerBg)"/>
+
+    <g class="wave-a">
+      <path d="M-40 88 C150 66, 320 104, 500 84 C690 64, 830 102, 990 80 L990 124 L-40 124 Z" fill="url(#waveGrad1)" opacity="0.26"/>
+    </g>
+    <g class="wave-b">
+      <path d="M-60 94 C160 110, 350 72, 540 92 C730 112, 860 76, 1000 94 L1000 124 L-60 124 Z" fill="url(#waveGrad2)" opacity="0.18"/>
+    </g>
+
+    <text x="450" y="40" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Thanks for visiting  ·  방문해 주셔서 감사합니다</text>
+    <text x="450" y="63" text-anchor="middle" class="mono" font-size="10.8" letter-spacing="1.25" fill="#72829A">GITHUB.COM/JOOOOYUN  —  ALWAYS EXPLORING, ALWAYS BUILDING</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="112" rx="18" stroke="#29364E" stroke-width="1.1"/>
+</svg>
