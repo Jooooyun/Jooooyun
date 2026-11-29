@@ -1,51 +1,150 @@
-<svg width="900" height="114" viewBox="0 0 900 114" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="124" viewBox="0 0 900 124" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="footerClip">
-      <rect x="1" y="1" width="898" height="112" rx="18"/>
+      <rect x="1" y="1" width="898" height="122" rx="16"/>
     </clipPath>
-    <linearGradient id="footerBg" x1="0" y1="0" x2="900" y2="114" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FAFBFD"/>
-      <stop offset="100%" stop-color="#F2F6FC"/>
+    <linearGradient id="footerVoid" x1="0" y1="0" x2="900" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020306"/>
+      <stop offset="100%" stop-color="#05070E"/>
     </linearGradient>
-    <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4F46E5"/>
-      <stop offset="50%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
+
+    <!-- Richer Planetary Orbital Horizon Atmosphere Bloom -->
+    <radialGradient id="horizonAtmosphere" cx="50%" cy="100%" r="58%">
+      <stop offset="0%" stop-color="#FFF2D6" stop-opacity="0.45"/>
+      <stop offset="28%" stop-color="#7CB7F8" stop-opacity="0.34"/>
+      <stop offset="62%" stop-color="#1E3F72" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#020306" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizonRim" x1="110" y1="0" x2="790" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#7CB7F8" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#FFF6E2" stop-opacity="0.96"/>
+      <stop offset="78%" stop-color="#7CB7F8" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="waveGrad2" x1="900" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="50%" stop-color="#4F46E5"/>
-      <stop offset="100%" stop-color="#0284C7"/>
+
+    <linearGradient id="footerMeteorGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFEF8" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#FFF4DC" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FFF4DC" stop-opacity="0"/>
     </linearGradient>
+    <filter id="horizonBlur" x="-25%" y="-100%" width="150%" height="300%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="rimGlow" x="-15%" y="-120%" width="130%" height="340%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <filter id="meteorGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
   </defs>
   <style>
-    @keyframes waveShiftA {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(-45px); }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.88; }
+      50% { opacity: 0.30; }
     }
-    @keyframes waveShiftB {
-      0%, 100% { transform: translateX(-35px); }
-      50% { transform: translateX(15px); }
+    @keyframes horizonBreath {
+      0%, 100% { opacity: 0.88; }
+      50% { opacity: 1; }
     }
-    .wave-a { animation: waveShiftA 10s ease-in-out infinite; }
-    .wave-b { animation: waveShiftB 13s ease-in-out infinite; }
-    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    @keyframes shootFoot {
+      0%, 20% { opacity: 0; transform: translateX(0px) scaleX(0.35); }
+      26% { opacity: 0.9; transform: translateX(-26px) scaleX(1); }
+      40% { opacity: 0.78; transform: translateX(-210px) scaleX(1); }
+      47% { opacity: 0; transform: translateX(-280px) scaleX(0.6); }
+      100% { opacity: 0; transform: translateX(-280px) scaleX(0.6); }
+    }
+    .twinkle-1 { animation: twinkle 5.5s ease-in-out infinite; }
+    .twinkle-2 { animation: twinkle 7.5s ease-in-out 1.5s infinite; }
+    .twinkle-3 { animation: twinkle 6.5s ease-in-out 3s infinite; }
+    .horizon { animation: horizonBreath 7s ease-in-out infinite; }
+    .meteor-f { animation: shootFoot 11s linear infinite; }
+    .sans { font-family: 'Pretendard Variable', 'Pretendard', 'Segoe UI Variable', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; }
     .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   </style>
 
   <g clip-path="url(#footerClip)">
-    <rect x="0" y="0" width="900" height="114" fill="url(#footerBg)"/>
+    <rect x="0" y="0" width="900" height="124" fill="url(#footerVoid)"/>
+    <g><circle class="twinkle-1" cx="735.5" cy="66.9" r="0.80" fill="#FFE4B0" opacity="0.36"/>
+      <circle cx="777.7" cy="112.8" r="0.55" fill="#F4B4A4" opacity="0.19"/>
+      <circle cx="206.1" cy="25.4" r="0.55" fill="#C4DEFF" opacity="0.39"/>
+      <circle cx="49.2" cy="88.1" r="0.80" fill="#C4DEFF" opacity="0.32"/>
+      <circle class="twinkle-2" cx="321.1" cy="113.3" r="1.35" fill="#B0D4FF" opacity="0.29"/>
+      <circle cx="480.3" cy="63.2" r="0.55" fill="#FFE4B0" opacity="0.08"/>
+      <circle cx="172.1" cy="25.0" r="0.55" fill="#C4DEFF" opacity="0.52"/>
+      <circle cx="596.3" cy="50.4" r="0.55" fill="#B0D4FF" opacity="0.1"/>
+      <circle cx="886.4" cy="24.9" r="1.35" fill="#C4DEFF" opacity="0.36"/>
+      <circle cx="196.6" cy="31.7" r="0.55" fill="#F6F9FF" opacity="0.57"/>
+      <circle class="twinkle-2" cx="714.6" cy="12.0" r="1.35" fill="#F6F9FF" opacity="0.47"/>
+      <circle cx="307.5" cy="30.4" r="1.05" fill="#FFE4B0" opacity="0.08"/>
+      <circle cx="316.0" cy="21.4" r="1.05" fill="#FFCE9E" opacity="0.08"/>
+      <circle cx="308.1" cy="88.0" r="0.55" fill="#B0D4FF" opacity="0.37"/>
+      <circle cx="679.4" cy="63.6" r="0.80" fill="#FFCE9E" opacity="0.12"/>
+      <circle cx="395.3" cy="48.2" r="0.80" fill="#B0D4FF" opacity="0.08"/>
+      <circle cx="221.4" cy="46.3" r="0.55" fill="#B0D4FF" opacity="0.15"/>
+      <circle cx="599.4" cy="82.2" r="1.35" fill="#C4DEFF" opacity="0.31"/>
+      <circle cx="229.6" cy="60.3" r="0.80" fill="#F6F9FF" opacity="0.14"/>
+      <circle cx="733.0" cy="99.4" r="1.35" fill="#F4B4A4" opacity="0.38"/>
+      <circle cx="291.6" cy="87.3" r="0.80" fill="#B0D4FF" opacity="0.37"/>
+      <circle cx="744.4" cy="112.5" r="0.80" fill="#C4DEFF" opacity="0.24"/>
+      <circle class="twinkle-3" cx="490.4" cy="98.9" r="0.55" fill="#FFE4B0" opacity="0.26"/>
+      <circle cx="344.7" cy="22.1" r="0.55" fill="#C4DEFF" opacity="0.08"/>
+      <circle class="twinkle-2" cx="74.6" cy="92.4" r="0.55" fill="#F6F9FF" opacity="0.49"/>
+      <circle class="twinkle-3" cx="849.5" cy="81.7" r="1.05" fill="#C4DEFF" opacity="0.43"/>
+      <circle cx="132.1" cy="55.3" r="0.55" fill="#FFE4B0" opacity="0.38"/>
+      <circle class="twinkle-2" cx="261.0" cy="101.0" r="0.80" fill="#FFCE9E" opacity="0.23"/>
+      <circle class="twinkle-3" cx="161.3" cy="71.5" r="1.35" fill="#B0D4FF" opacity="0.41"/>
+      <circle cx="764.4" cy="19.8" r="0.80" fill="#FFE4B0" opacity="0.53"/>
+      <circle class="twinkle-2" cx="124.8" cy="92.5" r="0.55" fill="#FFCE9E" opacity="0.46"/>
+      <circle cx="366.1" cy="55.1" r="0.55" fill="#B0D4FF" opacity="0.11"/>
+      <circle cx="859.8" cy="20.5" r="0.80" fill="#B0D4FF" opacity="0.5"/>
+      <circle cx="496.1" cy="20.3" r="1.05" fill="#FFE4B0" opacity="0.12"/>
+      <circle class="twinkle-1" cx="831.8" cy="87.2" r="0.80" fill="#FFCE9E" opacity="0.38"/>
+      <circle cx="157.7" cy="10.2" r="1.05" fill="#B0D4FF" opacity="0.39"/>
+      <circle cx="580.3" cy="102.1" r="0.55" fill="#FFCE9E" opacity="0.45"/>
+      <circle class="twinkle-2" cx="168.2" cy="19.8" r="0.55" fill="#F4B4A4" opacity="0.35"/>
+      <circle cx="133.2" cy="61.0" r="0.55" fill="#FFE4B0" opacity="0.25"/>
+      <circle cx="606.2" cy="76.8" r="0.80" fill="#FFE4B0" opacity="0.32"/>
+      <circle cx="566.8" cy="99.0" r="0.55" fill="#FFCE9E" opacity="0.28"/>
+      <circle class="twinkle-3" cx="32.8" cy="17.9" r="0.80" fill="#C4DEFF" opacity="0.51"/>
+      <circle cx="262.3" cy="76.4" r="0.55" fill="#F6F9FF" opacity="0.43"/>
+      <circle cx="306.3" cy="94.4" r="0.80" fill="#B0D4FF" opacity="0.38"/>
+      <circle class="twinkle-3" cx="176.4" cy="74.4" r="1.05" fill="#FFCE9E" opacity="0.42"/>
+      <circle cx="882.8" cy="12.4" r="0.80" fill="#F4B4A4" opacity="0.32"/>
+      <circle cx="99.7" cy="73.6" r="0.55" fill="#F4B4A4" opacity="0.16"/>
+      <circle cx="54.6" cy="63.2" r="0.55" fill="#FFCE9E" opacity="0.36"/>
+      <circle cx="382.3" cy="77.9" r="0.55" fill="#B0D4FF" opacity="0.39"/>
+      <circle cx="17.2" cy="110.9" r="0.80" fill="#FFE4B0" opacity="0.38"/>
+      <circle class="twinkle-2" cx="528.2" cy="11.9" r="0.55" fill="#F6F9FF" opacity="0.43"/>
+      <circle cx="455.3" cy="82.3" r="0.55" fill="#B0D4FF" opacity="0.46"/>
+      <circle class="twinkle-1" cx="339.0" cy="110.4" r="0.80" fill="#FFCE9E" opacity="0.26"/>
+      <circle cx="349.0" cy="20.2" r="1.35" fill="#B0D4FF" opacity="0.11"/>
+      <circle cx="256.2" cy="39.4" r="0.55" fill="#F6F9FF" opacity="0.09"/>
+      <circle cx="15.4" cy="21.9" r="0.80" fill="#F6F9FF" opacity="0.64"/>
+      <circle cx="519.5" cy="48.7" r="0.80" fill="#F6F9FF" opacity="0.08"/>
+      <circle cx="709.2" cy="66.9" r="0.55" fill="#C4DEFF" opacity="0.42"/>
+      <circle cx="795.3" cy="50.8" r="0.55" fill="#FFCE9E" opacity="0.47"/></g>
 
-    <g class="wave-a">
-      <path d="M-40 88 C150 66, 320 104, 500 84 C690 64, 830 102, 990 80 L990 124 L-40 124 Z" fill="url(#waveGrad1)" opacity="0.20"/>
-    </g>
-    <g class="wave-b">
-      <path d="M-60 94 C160 110, 350 72, 540 92 C730 112, 860 76, 1000 94 L1000 124 L-60 124 Z" fill="url(#waveGrad2)" opacity="0.14"/>
+    <g transform="translate(830, 18) rotate(-28)">
+        <g class="meteor-f">
+          <rect x="0" y="-0.8" width="96" height="1.6" rx="0.8" fill="url(#footerMeteorGrad)"/>
+          <circle cx="0" cy="0" r="4.5" fill="#FFE6B4" opacity="0.32" filter="url(#meteorGlow)"/>
+          <circle cx="0" cy="0" r="1.45" fill="#FFFEF8"/>
+        </g>
+      </g>
+
+    <!-- Planetary Orbital Horizon Arc -->
+    <g class="horizon">
+      <ellipse cx="450" cy="126" rx="410" ry="52" fill="url(#horizonAtmosphere)" filter="url(#horizonBlur)"/>
+      <ellipse cx="450" cy="282" rx="520" ry="190" fill="none" stroke="url(#horizonRim)" stroke-width="5" opacity="0.52" filter="url(#rimGlow)"/>
+      <ellipse cx="450" cy="282" rx="520" ry="190" fill="#03050B" stroke="url(#horizonRim)" stroke-width="1.6"/>
+      <ellipse cx="450" cy="92" rx="85" ry="5" fill="#FFF7E4" opacity="0.42" filter="url(#rimGlow)"/>
     </g>
 
-    <text x="450" y="40" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#0F172A">Thanks for visiting  ·  방문해 주셔서 감사합니다</text>
-    <text x="450" y="63" text-anchor="middle" class="mono" font-size="10.8" letter-spacing="1.25" fill="#64748B">GITHUB.COM/JOOOOYUN  —  ALWAYS EXPLORING, ALWAYS BUILDING</text>
+    <!-- Centered sign-off -->
+    <text x="450" y="40" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#F3F2EF">Thanks for visiting  ·  방문해 주셔서 감사합니다</text>
+    <text x="450" y="63" text-anchor="middle" class="mono" font-size="10.8" letter-spacing="1.3" fill="#848289">GITHUB.COM/JOOOOYUN  —  ALWAYS EXPLORING, ALWAYS BUILDING</text>
   </g>
 
-  <rect x="1" y="1" width="898" height="112" rx="18" stroke="#D8E1EE" stroke-width="1.1"/>
+  <rect x="1" y="1" width="898" height="122" rx="16" stroke="#1C202B" stroke-width="1.15"/>
 </svg>
