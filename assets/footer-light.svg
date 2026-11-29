@@ -28,14 +28,12 @@
       <stop offset="100%" stop-color="#FFF4DC" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Path following the curved orbital horizon crest for gliding sunrise flare -->
-    <path id="horizonCrestPath" d="M 290 101 Q 450 86 610 101 Q 450 86 290 101"/>
-
+    <!-- Soft radial atmospheric bloom sitting cleanly above the curved horizon -->
     <filter id="horizonBlur" x="-25%" y="-100%" width="150%" height="300%">
-      <feGaussianBlur stdDeviation="11"/>
+      <feGaussianBlur stdDeviation="14"/>
     </filter>
     <filter id="rimGlow" x="-15%" y="-120%" width="130%" height="340%">
-      <feGaussianBlur stdDeviation="3.2"/>
+      <feGaussianBlur stdDeviation="3.5"/>
     </filter>
     <filter id="meteorGlow" x="-200%" y="-200%" width="500%" height="500%">
       <feGaussianBlur stdDeviation="2.4"/>
@@ -191,20 +189,17 @@
       </g>
     </g>
 
-    <!-- Breathing Planetary Orbital Horizon + Gliding Sunrise Flare -->
+    <!-- Serene Planetary Orbital Horizon (atmosphere radiates upward only, dark planet masks underside) -->
     <g>
-      <ellipse cx="450" cy="126" rx="410" ry="52" fill="url(#horizonAtmosphere)" filter="url(#horizonBlur)">
-        <animate attributeName="opacity" values="0.78;1;0.78" dur="5.6s" repeatCount="indefinite"/>
+      <ellipse cx="450" cy="126" rx="400" ry="50" fill="url(#horizonAtmosphere)" filter="url(#horizonBlur)">
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="6.5s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="450" cy="282" rx="520" ry="190" fill="none" stroke="url(#horizonRim)" stroke-width="5.2" opacity="0.54" filter="url(#rimGlow)"/>
-      <ellipse cx="450" cy="282" rx="520" ry="190" fill="#03050B" stroke="url(#horizonRim)" stroke-width="1.65"/>
-
-      <!-- Orbital sunrise flare gliding smoothly along the horizon rim -->
-      <g>
-        <ellipse cx="0" cy="0" rx="68" ry="5.5" fill="#FFF7E4" opacity="0.58" filter="url(#rimGlow)"/>
-        <circle cx="0" cy="0" r="3" fill="#FFFFFF" filter="url(#meteorGlow)"/>
-        <animateMotion dur="10s" repeatCount="indefinite" path="M 290 101 Q 450 83 610 101 Q 450 83 290 101"/>
-      </g>
+      <!-- Outer soft blue-ivory rim halo along the exact curve -->
+      <ellipse cx="450" cy="282" rx="520" ry="190" fill="none" stroke="url(#horizonRim)" stroke-width="5.5" opacity="0.48" filter="url(#rimGlow)">
+        <animate attributeName="opacity" values="0.34;0.62;0.34" dur="6.5s" repeatCount="indefinite"/>
+      </ellipse>
+      <!-- Dark planet night-side silhouette cleanly covering the underside + crisp curved limb -->
+      <ellipse cx="450" cy="282" rx="520" ry="190" fill="#03050B" stroke="url(#horizonRim)" stroke-width="1.6"/>
     </g>
 
     <!-- Subtle dark backdrop behind text -->
