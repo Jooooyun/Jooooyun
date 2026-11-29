@@ -24,8 +24,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="Thanks for visiting — Jooooyun" src="./assets/footer-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cosmos-footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cosmos-footer-light.svg" />
+    <img alt="Thanks for visiting — Jooooyun" src="./assets/cosmos-footer-light.svg" width="100%" />
   </picture>
 </p>
